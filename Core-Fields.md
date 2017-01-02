@@ -1,5 +1,3 @@
-# Core fields
-
 The core package of NZazu already contains a basic amount of fields to use in a field definition. These fields can be extended or overwritten using a custom field factory.
 
 NZazu fiddle can be used to test the fields and form definition on demand.
